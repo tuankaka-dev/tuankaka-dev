@@ -1,12 +1,10 @@
 <h1 align="center">
   <a href="https://tuankaka-dev.github.io/">
-    <img src="./profile.svg" width="100%" alt="Võ Nguyễn Thế Tuấn — Embedded systems, IoT and TinyML" />
+    <img src="./profile.svg" width="100%" alt="Võ Nguyễn Thế Tuấn — Embedded systems, Signal processing" />
   </a>
 </h1>
 
 <p align="center">
-  <a href="https://tuankaka-dev.github.io/"><strong>Portfolio</strong></a>
-  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/tuankaka"><strong>LinkedIn</strong></a>
   &nbsp; · &nbsp;
   <a href="mailto:vonguyenthetuan@gmail.com"><strong>Email</strong></a>
@@ -15,18 +13,6 @@
 I’m **Tuấn**, a Computer Engineering student at **Da Nang University of Science and Technology**. I design printed circuit boards and write firmware for sensor networks and robots.
 
 ## Selected projects
-
-### [LoRa air quality monitor](https://github.com/tuankaka-dev/lora-esp32-air-monitor)
-
-I connected two ESP32 sensor nodes over LoRa. Each runs a TinyML model to flag conditions such as high CO₂ levels. A live heatmap uses inverse distance weighting to estimate air quality between stations.
-
-`FreeRTOS` `Edge Impulse` `Supabase` `Next.js`
-
-### [Line-following robot](https://tuankaka-dev.github.io/#project-robot)
-
-I designed the control board and 3D-printed the chassis. An Arduino reads an array of infrared sensors and adjusts each motor’s speed to keep the robot centered on the line.
-
-`Arduino` `C++` `PID control` `PCB design`
 
 ## GitHub activity
 
