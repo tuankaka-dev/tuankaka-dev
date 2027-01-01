@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1080 280" width="1080" height="280" role="img" aria-labelledby="name focus">
+  <title id="name">Võ Nguyễn Thế Tuấn</title>
+  <desc id="focus">Embedded systems, IoT and TinyML in Da Nang, Vietnam. An ESP32 module sits on a circuit board.</desc>
+  <style>
+    text { font-family: "Segoe UI", Helvetica, Arial, sans-serif }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace }
+    .signal { stroke-dasharray: 12 410; stroke-dashoffset: 12 }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: send 5s linear infinite }
+      .return { animation-delay: -2.5s }
+    }
+    @keyframes send { to { stroke-dashoffset: -410 } }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="1080" height="280" rx="22"/></clipPath>
+    <linearGradient id="board" x2="1" y2=".25">
+      <stop stop-color="#081727"/>
+      <stop offset=".6" stop-color="#0c2033"/>
+      <stop offset="1" stop-color="#0a323d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#22d3c5" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#22d3c5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shield" x2=".4" y2="1">
+      <stop stop-color="#edfaf9"/>
+      <stop offset=".55" stop-color="#bed6dd"/>
+      <stop offset="1" stop-color="#8eafbf"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1.1" fill="#95e1df" fill-opacity=".14"/>
+    </pattern>
+    <g id="via" stroke="#489c9f" stroke-width="2" fill="#0b2537">
+      <circle r="5"/><circle r="1.5" fill="#79dcd4" stroke="none"/>
+    </g>
+    <g id="pin">
+      <rect width="10" height="6" rx="1" fill="#ecc68a"/>
+      <circle cy="3" r="1.9" fill="#0b2332"/>
+    </g>
+    <g id="pads">
+      <use xlink:href="#pin"/><use xlink:href="#pin" y="11"/>
+      <use xlink:href="#pin" y="22"/><use xlink:href="#pin" y="33"/>
+      <use xlink:href="#pin" y="44"/><use xlink:href="#pin" y="55"/>
+    </g>
+    <g id="side">
+      <use xlink:href="#pads"/><use xlink:href="#pads" y="66"/>
+      <use xlink:href="#pin" y="132"/><use xlink:href="#pin" y="143"/>
+    </g>
+    <path id="tx" d="M634 207h46l44-44h79"/>
+    <path id="rx" d="M947 130h43l45-45h47"/>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="280" fill="url(#board)"/>
+    <rect width="1080" height="280" fill="url(#grid)"/>
+    <ellipse cx="876" cy="136" rx="270" ry="236" fill="url(#glow)"/>
+
+    <!-- Traces on the carrier board -->
+    <g fill="none" stroke="#357984" stroke-width="2" stroke-linejoin="round">
+      <path d="M803 86h-24l-40-40h-54L635-4M803 97h-30l-37-37h-53M803 108h-46l-26-26h-20"/>
+      <path d="M803 119h-92M803 130h-49l-16 16h-54M803 152h-83l-32 32h-26"/>
+      <path d="M803 174h-74l-48 48h-19M803 185h-66l-68 68H531l-31 31"/>
+      <path d="M803 196h-59l-46 46M803 218h-48l-66 66M803 229h-30l-55 55"/>
+      <path d="M947 86h23l34-34h54l26-26M947 97h28l31-31h78M947 108h33l32-32"/>
+      <path d="M947 141h49l23-23h38M947 152h57l29-29M947 163h38l45 45h54"/>
+      <path d="M947 174h32l49 49h24M947 185h23l60 60h54M947 207h28l36 36"/>
+      <path d="M947 229h22l56 56M825 245v14l-25 25M836 245v39M858 245v39M891 245v39M924 245v15l24 24"/>
+      <path d="M749 -4l32 32v16M966 37l40-41M983 256h-14l-11-11"/>
+      <g stroke="#4ed5c4" stroke-width="2.5">
+        <use xlink:href="#tx"/><use xlink:href="#rx"/>
+        <path d="M803 141h-46l-27 27M947 196h20l20 20"/>
+      </g>
+      <g stroke="#dafffb" stroke-linecap="round" stroke-width="3.5">
+        <use xlink:href="#tx" class="signal"/>
+        <use xlink:href="#rx" class="signal return"/>
+      </g>
+    </g>
+    <use xlink:href="#via" x="683" y="60"/><use xlink:href="#via" x="711" y="82"/>
+    <use xlink:href="#via" x="711" y="119"/><use xlink:href="#via" x="684" y="146"/>
+    <use xlink:href="#via" x="662" y="184"/><use xlink:href="#via" x="634" y="207"/>
+    <use xlink:href="#via" x="662" y="222"/><use xlink:href="#via" x="698" y="242"/>
+    <use xlink:href="#via" x="781" y="44"/><use xlink:href="#via" x="966" y="37"/>
+    <use xlink:href="#via" x="1012" y="76"/><use xlink:href="#via" x="1057" y="118"/>
+    <use xlink:href="#via" x="1033" y="123"/><use xlink:href="#via" x="1052" y="223"/>
+    <use xlink:href="#via" x="1011" y="243"/><use xlink:href="#via" x="983" y="256"/>
+
+    <!-- ESP32 radio module, antenna and shield -->
+    <g transform="translate(803 29)">
+      <rect x="-5" y="6" width="154" height="219" rx="6" fill="#03111d" opacity=".5"/>
+      <rect width="144" height="216" rx="3" fill="#091c27" stroke="#77adb4" stroke-width="2"/>
+      <path d="M12 46V10h20v23h14V10h14v23h14V10h14v23h14V10h28v23h-12v16M12 33h20v14"
+            fill="none" stroke="#efc388" stroke-width="4.5" stroke-linejoin="round"/>
+      <use xlink:href="#side" y="54"/>
+      <use xlink:href="#side" transform="translate(144 54) scale(-1 1)"/>
+      <g transform="translate(19 216) rotate(-90)">
+        <use xlink:href="#pads"/><use xlink:href="#pin" y="66"/>
+        <use xlink:href="#pin" y="77"/><use xlink:href="#pin" y="88"/><use xlink:href="#pin" y="99"/>
+      </g>
+      <rect x="15" y="49" width="114" height="152" rx="8" fill="#7498a7" stroke="#e0f8fa" stroke-width="2"/>
+      <rect x="19" y="53" width="106" height="144" rx="5" fill="url(#shield)"/>
+      <circle cx="30" cy="64" r="3" fill="#577787"/>
+      <g stroke="#285664" stroke-linecap="round" fill="none" stroke-width="3">
+        <path d="M54 96q18-17 36 0M60 102q12-11 24 0M66 108q6-5 12 0"/>
+        <circle cx="72" cy="114" r="1.2"/>
+      </g>
+      <text x="72" y="148" class="mono" font-size="25" font-weight="700" fill="#163a4d" text-anchor="middle">ESP32</text>
+      <path d="M40 172h64m-64 6h40" stroke="#6f929f" stroke-width="3"/>
+    </g>
+
+    <!-- Profile -->
+    <g transform="translate(53 0)">
+      <path d="M0 65h10l6-12 9 24 8-17 4 5h10" fill="none" stroke="#5eead4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="64" y="72" class="mono" fill="#87ebdc" font-size="21" font-weight="600" letter-spacing="3">DA NANG, VIETNAM</text>
+      <text x="-3" y="158" fill="#f5faff" font-size="62" font-weight="700" letter-spacing="-1.6">Võ Nguyễn Thế Tuấn</text>
+      <text y="221" fill="#c5dfec" font-size="31" font-weight="500">Embedded systems<tspan fill="#5eead4">   ·   </tspan>IoT<tspan fill="#5eead4">   ·   </tspan>TinyML</text>
+    </g>
+  </g>
+</svg>
