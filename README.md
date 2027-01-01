@@ -5,9 +5,8 @@
 </h1>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tuankaka"><strong>LinkedIn</strong></a>
-  &nbsp; · &nbsp;
-  <a href="mailto:vonguyenthetuan@gmail.com"><strong>Email</strong></a>
+  <a href="mailto:vonguyenthetuan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/tuankaka"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 I’m **Tuấn**, a Computer Engineering student at **Da Nang University of Science and Technology**. I design printed circuit boards and write firmware for sensor networks and robots.
