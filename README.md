@@ -1,8 +1,4 @@
-<h1 align="center">
-  <a href="https://tuankaka-dev.github.io/">
-    <img src="./profile.svg" width="100%" alt="Võ Nguyễn Thế Tuấn — Embedded systems, Signal processing" />
-  </a>
-</h1>
+
 
 <p align="center">
   <a href="mailto:vonguyenthetuan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" /></a>
